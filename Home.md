@@ -6,9 +6,9 @@
 ### Our Team name is Battleship 2019
 ### Team Details
 ### Group member:
-(1) Manfred Tham (100088899)
-(2) Yong Zhi Kiong (101208041)              
-(3) 
+### (1) Manfred Tham (100088899)
+### (2) Yong Zhi Kiong (101208041)              
+### (3) 
 
 ## 2. What is a Battleship game? What is the targeted platform, visual style and audio style we plan to adapt?
 Battleship (also Battleships or Sea Battle) is a strategy type guessing game for two players. It is played on ruled grids (paper or board) on which each player's fleet of ships (including battleships) are marked. The locations of the fleets are concealed from the other player. Players alternate turns calling "shots" at the other player's ships, and the objective of the game is to destroy the opposing player's fleet.
