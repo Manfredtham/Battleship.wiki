@@ -31,3 +31,11 @@ Battleship (also Battleships or Sea Battle) is a strategy type guessing game for
 5. The player who successfully locates all their opponent’s ships first by hitting each square they occupy is the winner as all ships have been destroyed.
 
 ## 6. Resources we need to prepare for battleship game (images, sounds)
+
+Images:
+- 2 sets of 5 ships (aircraft carrier is 5 squares long, battleship is 4 squares long, 2 submarines and 1 destroyer is 3 squares long, and a patroal boat which is 2 sqaures long)
+- Two 10x10 grid with numbers as the columns and letters (A-Z) as a reference for the row
+
+Sounds:
+- Missle launching sound effects
+- Explosion sounds effects
