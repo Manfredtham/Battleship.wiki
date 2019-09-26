@@ -10,4 +10,6 @@
 
 ## 4. Description of each GUI listed in (3)
 
-## 5. Resources we need to prepare for battleship game (images, sounds)
+## 5. How to play a digital battleship game? (rules or mechanics)
+
+## 6. Resources we need to prepare for battleship game (images, sounds)
