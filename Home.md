@@ -1,4 +1,4 @@
-Welcome to the Battleship wiki!
+### Welcome to the Battleship wiki page!
 
 # h1![pepecry](https://pbs.twimg.com/media/C4k-uRdUMAAZyzl.jpg)
 
