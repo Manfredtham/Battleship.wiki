@@ -5,7 +5,7 @@
 ## 1. Team and title details
 ### Our Team name is Battleship 2019
 ### Team Details
-###Group member:
+### Group member:
 (1) Manfred Tham (100088899)
 
 (2) Yong Zhi Kiong (101208041)              
