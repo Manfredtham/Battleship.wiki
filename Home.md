@@ -3,6 +3,10 @@
 ![](https://aptira.com/wp-content/uploads/2018/03/Swinburne-logo-Landscape-BW.jpg)
 
 ## 1. Team and title details
+### Our Team name is Battleship 2019
+### Team Details
+Group member = Manfred Tham (100088899)
+              
 
 ## 2. What is a Battleship game? What is the targeted platform, visual style and audio style we plan to adapt?
 
