@@ -21,4 +21,11 @@ Battleship (also Battleships or Sea Battle) is a strategy type guessing game for
 
 ## 5. How to play a digital battleship game? (rules or mechanics)
 
+1. There will be two players per game with each of them having 5 ships of different size (2 to 5) squares
+2. The player starts off by secretly placing the ships on a grid of ten columns by ten rows. These represent the location of the ships on a battlefield.
+2. Once determined who will go first, the first person will pick a sqaure at random, calling it by its reference of column reference and row number, for example D4. This will represent them firing a missle directly at the squre.
+3. If the opposing player has any part of one of their ships positioned on this square they must call “hit” and mark on their battlefield (grid) which part has been hit. 
+4. Equally the attacking player will place an “X” on their blank grid (the mirror of their opponents field) to show a hit. In this instance the first player will now be allowed to make another guess. This continues until the attacking player misses.
+5. The player who successfully locates all their opponent’s ships first by hitting each square they occupy is the winner as all ships have been destroyed.
+
 ## 6. Resources we need to prepare for battleship game (images, sounds)
