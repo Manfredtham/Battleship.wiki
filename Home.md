@@ -29,7 +29,7 @@ Battleship (also Battleships or Sea Battle) is a strategy type guessing game for
 
 ## 3. Graphical User Interfaces (3)
 ### Sample 1:
-![](https://user-images.githubusercontent.com/55526113/65664632-4fb71880-e06c-11e9-8027-252f6ec88762.jpg)
+![](https://softfamous.com/wp-content/uploads/2017/11/battleship.jpg)
 
 ### Sample 2:
 ![](http://img.bhs4.com/95/D/95D550FDD0C1DD4888B206C17857C36C26110B6B_lis.jpg)
