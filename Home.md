@@ -28,16 +28,21 @@ Battleship (also Battleships or Sea Battle) is a strategy type guessing game for
 * In keeping with the visual style, we will use audio effects suited to sail ships, and seagulls.
 
 ## 3. Graphical User Interfaces (3)
-### Sample 1:
+### Start Screen:
 ![](https://www.gamesloon.com/games/screenshots/origineel/26280.jpg)
 
-### Sample 2:
+### In-Game Screen:
 ![](https://www.gamesloon.com/games/screenshots/origineel/7316.jpg)
 
-### Sample 3:
+### End-Game Screen:
 ![](http://www.howtogeek.com/wp-content/uploads/2010/08/battleshipsgeneralquarters12.png)
 
 ## 4. Description of each GUI listed in (3)
+* Start Screen: This is the start screen which also functions as a menu screen. After the players have entered their name, the next screen will be shown / the game will start.
+
+* In-Game Screen: In the game, each player first need to place all five battleships onto the board. After placing all the battleships, the players will take turns to select the tiles that they want to hit. If a battleship is hit, the 'hit battleship' sound effect will be played and the tile will be placed with a 'X' mark. If the player do not hit the battleship (hit water), the 'hit water' sound effect will be played and the tile will also be added with the 'X' mark. When a battleship is destroyed, the image of the battleship will turn into the image of destroyed battleship. Players will continue to attack each other until one of the player has sunk all the opponent's battleships.
+
+* End-Game Screen: The end screen will be displayed when all the battleships of one of the player has been destroyed. The score/result of the player be shown simultaneously with the 'Victory' or 'Defeat' sound effect playing in the background. The player can also choose to restart the game by clicking "PLAY AGAIN" button.
 
 ## 5. How to play a digital battleship game? (rules or mechanics)
 
