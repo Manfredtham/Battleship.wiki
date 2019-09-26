@@ -28,7 +28,7 @@ Battleship (also Battleships or Sea Battle) is a strategy type guessing game for
 * In keeping with the visual style, we will use audio effects suited to sail ships, and seagulls.
 
 ## 3. Graphical User Interfaces (3)
-
+![](https://user-images.githubusercontent.com/55526113/65664632-4fb71880-e06c-11e9-8027-252f6ec88762.jpg)
 ## 4. Description of each GUI listed in (3)
 
 ## 5. How to play a digital battleship game? (rules or mechanics)
