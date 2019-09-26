@@ -15,7 +15,17 @@
 ## 2. What is a Battleship game? What is the targeted platform, visual style and audio style we plan to adapt?
 Battleship (also Battleships or Sea Battle) is a strategy type guessing game for two players. It is played on ruled grids (paper or board) on which each player's fleet of ships (including battleships) are marked. The locations of the fleets are concealed from the other player. Players alternate turns calling "shots" at the other player's ships, and the objective of the game is to destroy the opposing player's fleet.
 
+### Battleship Game Wireframe:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Battleship_game_board.svg/500px-Battleship_game_board.svg.png)
+
+### Targeted Platform:
+* We will be creating this app for Android mobile devices, so that friends can play against each other on their phones. In the future we may also target iPhones. By creating for Android, we leverage the most popular mobile platform to ensure high uptake of our game.
+
+### Visual Style
+* We will be aiming for a very old school visual style. The overall motif is sepia, age-of-sail chart style drawings. Grid pages should look hand-drawn, and ship drawings should appropriately old.
+
+### Audo Style
+* In keeping with the visual style, we will use audio effects suited to sail ships, and seagulls.
 
 ## 3. Graphical User Interfaces (3)
 
