@@ -3,8 +3,8 @@
 
 <br/>
 
-###  List of Issues
-## Functional Errors:
+##  List of Issues
+### Functional Errors:
 #### 1. ALL
      - Missing reference System.Data
 
