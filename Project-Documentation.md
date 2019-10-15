@@ -4,7 +4,7 @@
 # List of Issues
 ## Bug Fixes:
 1. Map coordinate error, deployment of ships is offset by 3 cells in the y-axis.
-###_In DeploymentController.cs:_
+### _In DeploymentController.cs:_
     * ROW 105: row = Convert.ToInt32 (Math.Floor ((mouse.Y) -> ((mouse.Y - UtilityFunctions.FIELD_TOP)
 
 2. Play button / Ships menu covered by solid color.
