@@ -1,7 +1,10 @@
 # Coding Standard
-# 
-# 
+* C# Coding Standard
+
+<br/>
 # List of Issues
+## Functional Errors:
+
 ## Bug Fixes:
 1) Map coordinate error, deployment of ships is offset by 3 cells in the y-axis.
 ##### _In DeploymentController.cs:_
