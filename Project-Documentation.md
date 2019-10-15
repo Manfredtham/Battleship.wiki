@@ -25,15 +25,30 @@
      ROW 314 = Added a delay of 1ms between animation cells using SwinGame.Delay(10) to improve the effect.
  
 ## New Feature:
-1. Add result summary in endgame
+1. Add Current Difficulty
+##### _In GameResources.cs:_
+     ROW 21: Add new font named "MenuLarge"
+
+##### _In MenuController.cs:_
+     ROW 44: Create new variable (CURRENT_DIFFICULTY)
+     ROW 148: Draw current difficulty by adding new SwinGame.DrawTextLines(...)
+     ROW 292-300: Add new codes to change current difficulty in PerformSetupMenuAction() function. (CURRENT_DIFFICULTY = ...)
+
+2. Add Score Monitor
+##### _In GameResources.cs:_
+     ROW 65: Instantiate variable: const int SCORE_TOP = 306, for Score's position.
+     ROW 79: Draw the score to the screen by adding SwinGame.DrawText (GameController.HumanPlayer.Score.ToString (), Color.White, GameResources.GameFont ("Menu"), SCORES_LEFT, SCORE_TOP);
+
+##### _In Images folder:_
+     Edit background image: add score's row
+
+3. Add Result Summary in endgame
 ##### _In EndingGameController.cs:_
      ROW 27 - 39: Add more SwinGame.DrawTextLines()
 ##### _In GameResources.cs:_
      ROW 17: Add new font named "ArialSmall"
 
-<br/>
-
-2. Add pause button
+4. Add Pause button
 ##### _In GameResources.cs:_
      ROW 36 -> Add new image named PauseButton
 
