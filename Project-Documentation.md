@@ -111,3 +111,99 @@
 
 ##### _In Images folder:_
      Add pause button image
+
+#### 5. Add Github button
+##### _In Images folder:_
+     Create Guthub button image
+
+##### _In MenuController.cs:_
+     ROW 135-144 ->
+
+          //If wiki page button is clicked
+	      Point2D mouse = default (Point2D);
+
+	      mouse = SwinGame.MousePosition ();
+	      int mouseX = Convert.ToInt32 (mouse.X);
+	      int mouseY = Convert.ToInt32 (mouse.Y);
+
+	      if (mouseX > 700 && mouseX < 780 && mouseY > 200 && mouseY <246) {
+	       Process.Start ("https://github.com/Manfredtham/Battleship/wiki");
+	      }
+
+     ROW 233-234 ->
+
+          //Add navigator to Group Wiki page.
+	      SwinGame.DrawText ("About Us", Color.White, GameResources.GameFont ("Menu"), 695, 160);
+	      SwinGame.DrawBitmap (GameResources.GameImage ("GitHub"), 700, 200);
+
+#### 6. Add Discovery Timer
+##### _In DeploymentController.cs:_
+     ROW 77 -> const int TIMER_LEFT = 510;
+     ROW 78 -> const int TIMER_TOP = 85;
+
+     ROW 108 -> SwinGame.DrawText (GameController.timeCount (480000), Color.White, GameResources.GameFont ("MenuMedium"), 
+                TIMER_LEFT, TIMER_TOP);
+
+
+
+##### _In GameController.cs:_
+     ROW 33-61 ->
+
+	    public static string timeCount (int _time)
+	    {
+
+		SwinGame.StartTimer (_timer);
+		int _timeLeft = 480000;
+		_timeLeft -= (int)SwinGame.TimerTicks (_timer);
+		_timeLeft /= 1000;
+
+		if (_timeLeft < 0) {
+			_timeLeft = 0;
+		_time -= (int)SwinGame.TimerTicks (_timer);
+		_time /= 1000;
+
+		if (_time < 0) {
+			_time = 0;
+			SwitchState (GameState.EndingGame);
+		}
+
+		int _mins, _secs;
+
+		_mins = _timeLeft / 60;
+		_secs = _timeLeft - (_mins * 60);
+		_mins = _time / 60;
+		_secs = _time - (_mins * 60);
+
+		string _time;
+		string _timeLeft;
+
+		if (_secs < 10) 
+		{
+
+			_time = _mins + ":0" + _secs;
+			_timeLeft = _mins + ":0" + _secs;
+		} 
+		else 
+		{
+
+			_time = _mins + ":" + _secs;
+			_timeLeft = _mins + ":" + _secs;
+		}
+
+		return _time;
+		return _timeLeft;
+            }
+
+     ROW 370-372 ->
+
+            case GameState.Discovering:
+	    if (SwinGame.TimerTicks (Timer) == 0) {
+		  SwinGame.StartTimer (Timer);
+	    }
+
+     ROW 375 ->
+
+	    case GameState.EndingGame:
+		  SwinGame.StopTimer (Timer);
+
+
